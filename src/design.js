@@ -1,6 +1,6 @@
-// Cloudflare Pages Function: POST /api/design
+// POST /api/design (called from src/worker.js)
 // Receives the "Send your design" form and emails it to her, with the picture attached,
-// using Resend (free tier). Settings in Cloudflare › Pages project › Settings › Variables and secrets:
+// using Resend (free tier). Settings in Cloudflare › Workers & Pages › regalcouture › Settings › Variables and secrets:
 //   RESEND_API_KEY  (secret)  your Resend API key
 //   TO_EMAIL                  where design requests should go
 //   FROM_EMAIL      (optional) e.g. "Regal Couture <hello@yourdomain.com>" once the domain is verified in Resend.
@@ -21,7 +21,7 @@ function toBase64(buf) {
   return btoa(bin);
 }
 
-export async function onRequestPost({ request, env }) {
+export async function handleDesign(request, env) {
   let form;
   try { form = await request.formData(); } catch { return back(request, '/design.html?error=form'); }
 
