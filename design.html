@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send your design | Regal Couture</title>
+<meta name="description" content="Send a picture of the dress you want made and get ideas, fabric suggestions and a rough quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="index.html"><img class="logo-mark" src="images/logo-mark.svg" alt="" width="40" height="48"><span>REGAL COUTURE</span></a>
+<button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E1A1D" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="nav" id="site-nav" aria-label="Main">
+<a href="portfolio.html">Portfolio</a>
+<a href="index.html#services">Services</a>
+<a href="design.html" aria-current="page">Send a design</a>
+<a href="#contact">Contact</a>
+<a class="btn btn-primary" href="book.html">Book an appointment</a>
+</nav>
+</div>
+</header>
+<main id="main">
+
+<section class="wrap page-intro" style="padding-bottom:40px">
+<h1>Send me your dream design</h1>
+<p>Share a sketch, a screenshot from Instagram or Pinterest, or a photo of a dress you love. I'll reply with ideas, fabric suggestions and a rough quote.</p>
+</section>
+<section class="wrap form-grid">
+<div class="chat-box">
+<h2 style="font-size:22px">Prefer to chat?</h2>
+<p class="muted">Send your pictures straight to me on WhatsApp or Instagram.</p>
+<div class="actions">
+<a class="btn btn-dark" href="https://wa.me/[WHATSAPP_NUMBER]" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>WhatsApp me</a>
+<a class="btn btn-outline" href="https://ig.me/m/[INSTAGRAM_HANDLE]" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>Instagram DM</a>
+</div>
+</div>
+<form class="panel stack" name="design-request" method="POST" action="/api/design" enctype="multipart/form-data">
+<p class="form-error" id="form-error" role="alert" hidden></p>
+<p class="hidden-field" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<div class="row">
+<label>Your name<input type="text" name="name" autocomplete="name" required></label>
+<label>WhatsApp or phone<input type="tel" name="phone" autocomplete="tel" required></label>
+</div>
+<label>Email<input type="email" name="email" autocomplete="email"></label>
+<div class="row">
+<label>What is it for?<select name="occasion"><option>Wedding</option><option>Party or event</option><option>Everyday wear</option><option>Alteration</option><option>Other</option></select></label>
+<label>When do you need it?<input type="date" name="needed_by"></label>
+</div>
+<label class="upload">Design picture (JPG or PNG, up to 8 MB)<input type="file" name="design_picture" accept="image/jpeg,image/png,image/webp,image/heic"></label>
+<label>Tell me about it<textarea name="details" rows="4" placeholder="Colours, fabric, length, budget, anything you'd change"></textarea></label>
+<button class="btn btn-primary" type="submit">Send my design</button>
+<p class="note" style="text-align:center">I usually reply within [X] days.</p>
+</form>
+</section>
+
+</main>
+<footer class="site-footer" id="contact">
+<div class="wrap">
+<div class="footer-cta">
+<h2>Ready to create something made just for you?</h2>
+<a class="btn btn-light" href="book.html">Book an appointment</a>
+</div>
+<div class="footer-bottom">
+<div class="socials">
+<a href="https://wa.me/[WHATSAPP_NUMBER]" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>WhatsApp</a>
+<a href="https://instagram.com/[INSTAGRAM_HANDLE]" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>Instagram</a>
+<a href="https://youtube.com/@[YOUTUBE_HANDLE]" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>YouTube</a>
+<a href="tel:[PHONE_NUMBER]">[PHONE NUMBER]</a>
+</div>
+<span class="small">[LOCATION] · © <span data-year>2026</span> Regal Couture</span>
+</div>
+</div>
+</footer>
+<a class="wa-float" href="https://wa.me/[WHATSAPP_NUMBER]" aria-label="Chat on WhatsApp" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg></a>
+<script src="js/main.js"></script>
+</body>
+</html>
